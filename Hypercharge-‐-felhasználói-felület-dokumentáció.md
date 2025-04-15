@@ -51,3 +51,10 @@ Admin felhasználó esetén van még egy link a navbarban, az admin panel
 Itt többek között az admin felhasználó szerkeszthet, törölhet, hozzáadhat terméket.
 ![image](https://github.com/user-attachments/assets/99997791-6a28-4515-8785-8b939bcfc954)
 
+
+## Belépési adatok
+Általános felhasználó: evaszabo
+jelszó: password2
+
+Admin: adamkovacs
+jelszó: password1
